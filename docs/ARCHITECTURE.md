@@ -94,6 +94,6 @@ MCP 入口暴露全部 7 个工具、不按类裁剪、不过 `InstrumentedToolC
 
 ## 相关文档
 
-- [状态机](./STATE-MACHINE.md)——10 个状态、13 条转移、7 条不变量
+- [状态机](./STATE-MACHINE.md)——10 个状态、16 条转移、7 条不变量
 - [术语表](../GLOSSARY.md)
 - ADR：[0001 扣款是事件](./adr/0001-deduction-is-an-event-not-a-state.md) · [0002 单进程](./adr/0002-java-runtime-python-only-for-evaluation.md) · [0003 一台状态机](./adr/0003-one-state-machine-on-deduction.md) · [0004 规则进上下文、答案不进](./adr/0004-rules-in-context-answers-never.md) · [0005 证据 ID](./adr/0005-evidence-ids-from-natural-keys.md) · [0006 轨迹是旁路](./adr/0006-trace-is-a-sidecar.md) · [0007 CI 不跑模型](./adr/0007-ci-runs-pipeline-not-model.md) · [0008 结构与正文的作者](./adr/0008-dispute-document-projection-and-narrative.md)

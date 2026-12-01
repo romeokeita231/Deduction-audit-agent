@@ -168,5 +168,4 @@ is a judgment rather than an oversight; the reasons are in
 - [Architecture](docs/ARCHITECTURE.md) and its [diagram](docs/assets/architecture.svg)
 - [State machine](docs/STATE-MACHINE.md)
 - [Decision records](docs/adr/): ADR 0001 to 0009
-- [Design Q&A](docs/QA.md): twenty questions the design has to answer
 - [Evaluation report at `4d9dc43`](docs/eval/reports/2026-10-31-4d9dc43/report.md)

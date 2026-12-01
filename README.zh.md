@@ -95,5 +95,4 @@ python -m eval.metrics target/eval/results.ndjson --report docs/eval/reports --c
 - [架构](docs/ARCHITECTURE.md)及其[架构图](docs/assets/architecture.svg)
 - [状态机](docs/STATE-MACHINE.md)
 - [决策记录](docs/adr/)：ADR 0001–0009
-- [设计问答](docs/QA.md)：设计必须回答的 20 个问题
 - [commit `4d9dc43` 的评估报告](docs/eval/reports/2026-10-31-4d9dc43/report.md)
